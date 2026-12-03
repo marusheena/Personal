@@ -2544,7 +2544,7 @@ main {}
 
 .hr-learned {
     margin: 0;
-    padding: 0 0 0 16px;
+    padding: 0 0 0 24px;
     border-left: 2px solid var(--accent-color);
     font-size: 17px;
     line-height: 1.6;
