@@ -35,7 +35,28 @@
    href="img/favicon-16x16.png"
   />
   <link rel="manifest" href="img/site.webmanifest" />
-  <link rel="stylesheet" type="text/css" href="css/style.css?v=cases2" />
+  <link rel="stylesheet" type="text/css" href="css/style.css?v=cases3" />
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("consent", "default", {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem("mm_cookie_consent") === "granted") {
+        gtag("consent", "update", { analytics_storage: "granted" });
+      }
+    } catch (e) {}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4T363PVQBS"></script>
+  <script>
+    gtag("js", new Date());
+    gtag("config", "G-4T363PVQBS");
+  </script>
  </head>
  <body>
   <header></header>
@@ -183,6 +204,10 @@
     </div>
    </section>
   </main>
+  <footer class="site-footer">
+   <button type="button" class="cookie-settings" data-cookie-settings>Cookies</button>
+  </footer>
   <script src="js/custom.js"></script>
+  <script src="js/consent.js?v=1"></script>
  </body>
 </html>
