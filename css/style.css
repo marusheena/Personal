@@ -2712,6 +2712,10 @@ main {}
         max-width: 100%;
     }
 
+    .hr-hero:not(.hr-hero--solo) .hr-cta-row .hr-github-link {
+        order: -1;
+    }
+
     .hr-hero:not(.hr-hero--solo) .hr-example {
         width: 100%;
         max-width: 100%;
