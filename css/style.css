@@ -368,27 +368,34 @@ footer .footer-cv-link {
     gap: 12px;
 }
 
-.cookie-banner-actions button,
-.cookie-banner-actions [data-cookie-accept],
-.cookie-banner-actions [data-cookie-reject] {
+.cookie-banner-actions button {
     min-width: 108px;
     padding: 10px 18px;
-    border: 1px solid #fff;
+    border: 1px solid transparent;
     border-radius: 8px;
-    background: #fff;
     font-family: inherit;
     font-size: 14px;
     line-height: 1.2;
     font-weight: 500;
-    color: var(--accent-color);
     cursor: pointer;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    transition: opacity 0.15s ease;
+}
+
+.cookie-banner-actions [data-cookie-accept] {
+    background: #fff;
+    border-color: #fff;
+    color: var(--accent-color);
+}
+
+.cookie-banner-actions [data-cookie-reject] {
+    background: #1b1b1b;
+    border-color: #1b1b1b;
+    color: #fff;
 }
 
 .cookie-banner-actions button:hover,
 .cookie-banner-actions button:focus-visible {
-    background: rgba(255, 255, 255, 0.82);
-    color: var(--accent-color);
+    opacity: 0.88;
 }
 
 @media (max-width: 740px) {
